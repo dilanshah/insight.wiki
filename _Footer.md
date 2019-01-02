@@ -1,0 +1,1 @@
+![](https://github.com/dilanshah/insight/blob/master/Insight___Logo_Design.jpg?raw=true)
